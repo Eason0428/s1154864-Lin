@@ -3,7 +3,7 @@
 ## Siamese Networks for CIFAR-10 Pair Verification
 
 **Course:** Pattern Recognition (EEB532 template adapted)  
-**Student:** [Add your name]  
+**Student:**林奕辰  
 **Instructor / section:** [Add details]  
 **Date:** [Add submission date]
 
