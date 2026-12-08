@@ -4,7 +4,7 @@ Final project materials for a contrastive Siamese convolutional network trained 
 
 ## Main result
 
-- Baseline run: 75.23% peak test pair accuracy (14 epochs; Adadelta, batch 64, gamma 0.7).
+- Baseline run: 74.72% peak test pair accuracy (14 epochs; Adadelta, batch 64, gamma 0.7).
 - Best recorded run: 79.93% peak test pair accuracy at epoch 11 (Adam, learning rate 3e-4, batch 64, gamma 0.95), a +4.70 percentage-point change versus baseline.
 - A separate final merged run recorded 79.04% at epoch 14. See `results/data/` for the original JSON histories; these are separate runs and should not be combined as if they were one curve.
 
