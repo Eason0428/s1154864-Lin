@@ -1,17 +1,21 @@
 # Siamese Networks for CIFAR-10 Pair Verification
 
-Final project materials for a contrastive Siamese convolutional network trained to decide whether two CIFAR-10 images belong to the same class. The project compares normalization, optimizer and learning rate, batch size, and contrastive-loss margin (gamma).
+Final project materials for a contrastive Siamese convolutional network trained to decide whether two CIFAR-10 images belong to the same class. Experiments compare normalization, optimizer and learning rate, batch size, and the contrastive-loss margin (gamma).
 
-## Main result
+## Main results
 
-- Baseline run: 74.72% peak test pair accuracy (14 epochs; Adadelta, batch 64, gamma 0.7).
-- Best recorded run: 79.93% peak test pair accuracy at epoch 11 (Adam, learning rate 3e-4, batch 64, gamma 0.95), a +4.70 percentage-point change versus baseline.
-- A separate final merged run recorded 79.04% at epoch 14. See `results/data/` for the original JSON histories; these are separate runs and should not be combined as if they were one curve.
+The headline comparison uses the final, 14th-epoch results from the original baseline notebook and the best-history run:
+
+- Original notebook baseline: **74.72%** final test pair accuracy.
+- Best-history run: **79.61%** final test pair accuracy, a **+4.89 percentage-point** difference from that baseline.
+- Their within-run peaks were 75.91% (baseline, epoch 11) and 79.93% (best-history, epoch 11). Peak values are reported separately from final-epoch values.
+
+Other files contain separate runs: `baseline_history.json` records a separate run ending at 75.14% and peaking at 75.23% in epoch 13; the final-merged run ends at 79.04%. These runs are not substituted into the headline comparison. See `report.md` and `results/data/` for detail.
 
 ## Repository layout
 
-- `report.md` — report following the provided report's topic-adapted sections.
-- `presentation.pptx` — final presentation.
+- `report.md` — final report following the supplied report's topic-adapted sections.
+- `presentation.pptx` — final project presentation.
 - `notebooks/` — original, integrated, and main experiment notebooks.
 - `results/figures/` — supplied plots and qualitative pair visualizations.
 - `results/data/` — experiment summaries and epoch histories.
@@ -19,7 +23,7 @@ Final project materials for a contrastive Siamese convolutional network trained 
 
 ## Method overview
 
-The model uses a shared convolutional encoder for both images and learns a compact embedding. Euclidean distance between the two embeddings is compared with a margin-based contrastive objective. Positive pairs come from the same CIFAR-10 class; negative pairs come from different classes. The ablation experiments vary one configuration group at a time as recorded in `experiment_results.json`.
+The model uses a shared convolutional encoder for both images and learns an embedding for each. Euclidean distance between embeddings is compared with a margin-based contrastive objective. Positive pairs come from the same CIFAR-10 class; negative pairs come from different classes. Ablations vary one configuration group at a time as recorded in `experiment_results.json`.
 
 ## Run the notebook
 
@@ -27,11 +31,11 @@ The model uses a shared convolutional encoder for both images and learns a compa
 2. Open `notebooks/main.ipynb` and run cells from top to bottom. The notebook downloads CIFAR-10 through torchvision if it is not cached.
 3. Runtime depends on hardware. The recorded experiments used 14 epochs; results can vary by hardware, library version, and random state.
 
-The notebooks are the authoritative implementation. The project does not include model checkpoints or the CIFAR-10 binary dataset.
+The notebooks are the implementation reference. The project does not include model checkpoints or the CIFAR-10 binary dataset.
 
 ## Reproducibility and interpretation
 
-The supplied histories identify seed 1 and 14 epochs for baseline/best runs. Reported test metrics are from the provided experiment artifacts; the test set was used during the reported configuration search, so final performance should be treated as exploratory rather than an untouched holdout estimate. Some JSON files reflect separate runs with small differences. The charts are included as supplied.
+The original baseline notebook and best-history run each contain 14 epochs. The test set was used during the reported configuration search, so the result is exploratory rather than an untouched holdout estimate. Other histories reflect separate runs with different final and peak values. Their original data files are retained so the differences remain traceable.
 
 ## References
 
@@ -44,5 +48,5 @@ See [`references/REFERENCES.md`](references/REFERENCES.md).
 - [x] Presentation slides
 - [x] Source notebooks
 - [x] Experimental figures and histories
-- [ ] GitHub repository URL — add after publishing
+- [x] Public GitHub repository
 - [ ] Student name, course section, instructor, and submission date — fill in before submission
