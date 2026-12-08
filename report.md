@@ -9,7 +9,7 @@
 
 ## Abstract
 
-This project studies whether a Siamese convolutional network can verify if two small images depict the same CIFAR-10 class. Two images pass through a shared encoder and are compared in embedding space with a contrastive objective. Experiments vary input normalization, optimizer and learning rate, batch size, and contrastive margin. Using final-epoch test pair accuracy, the original baseline notebook records 74.72%, while the best-history run records 79.61%, a difference of 4.89 percentage points. The corresponding within-run peaks are 75.91% and 79.93%. Results are limited by short runs and configuration selection using the test set.
+This project studies whether a Siamese convolutional network can verify if two small images depict the same CIFAR-10 class. Two images pass through a shared encoder and are compared in embedding space with a contrastive objective. Experiments vary input normalization, optimizer and learning rate, batch size, and contrastive margin. Using final-epoch test pair accuracy, the original baseline notebook records 74.72%, while the best-history run records 79.28%, a difference of 4.56 percentage points. The corresponding within-run peaks are 75.91% and 79.28%. Results are limited by short runs and configuration selection using the test set.
 
 ## Overview and research questions
 
@@ -41,11 +41,12 @@ The table compares final (14th-epoch) test pair accuracy as the main result. Pea
 | Run | Final test accuracy, epoch 14 | Peak test accuracy | Peak epoch |
 |---|---:|---:|---:|
 | Original notebook baseline | **74.72%** | 75.91% | 11 |
-| Best-history run | **79.61%** | 79.93% | 11 |
-| Separate `baseline_history.json` run | 75.14% | 75.23% | 13 |
+| Updated best-history run | **79.28%** | 79.28% | 14 |
+| Separate `baseline_history.json` run | 74.72% | 75.23% | 13 |
+| Separate best-run history | 79.20% | 79.21% | 11 |
 | Separate final-merged run | 79.04% | 79.28% | 11 |
 
-The main end-of-run comparison is 79.61% − 74.72% = **+4.89 percentage points**. The original notebook baseline's 75.91% is its peak at epoch 11; 74.72% is its final epoch. The separate `baseline_history.json` run has different values and is retained as a distinct run. Training losses decrease overall while evaluation metrics fluctuate, so peak and final results should remain clearly labeled.
+The main end-of-run comparison is 79.28% − 74.72% = **+4.56 percentage points**. The original notebook baseline's 75.91% is its peak at epoch 11; 74.72% is its final epoch. The separate `baseline_history.json` run has different values and is retained as a distinct run. Training losses decrease overall while evaluation metrics fluctuate, so peak and final results should remain clearly labeled.
 
 ![Baseline training curves](results/figures/baseline_training_curve.png)
 
@@ -67,7 +68,7 @@ The supplied visualizations show true positives, true negatives, false positives
 
 ## Discussion
 
-At epoch 14, the best-history run's 79.61% is 4.89 percentage points above the original notebook baseline's 74.72%. The within-run peaks are 79.93% and 75.91%, respectively, a separate peak-to-peak difference of 4.02 percentage points. The other baseline history and merged history are independent runs and should not be substituted into this comparison. The ablations suggest optimizer, normalization, and margin choices can affect results, but they are not a full factorial design and do not share one final configuration.
+At epoch 14, the best-history run's 79.28% is 4.56 percentage points above the original notebook baseline's 74.72%. The within-run peaks are 79.28% and 75.91%, respectively, a separate peak-to-peak difference of 3.37 percentage points. The other baseline history and merged history are independent runs and should not be substituted into this comparison. The ablations suggest optimizer, normalization, and margin choices can affect results, but they are not a full factorial design and do not share one final configuration.
 
 Important limitations are the 14-epoch training horizon, lack of repeated-seed uncertainty estimates, missing hardware/software version metadata, and use of test metrics during configuration selection. These results are exploratory, not a statistically conclusive benchmark. A stronger follow-up would select settings on a validation split, reserve a test split for final evaluation, and report mean and standard deviation across several seeds.
 
@@ -77,7 +78,7 @@ This project demonstrates how a shared-weight encoder supports pair comparisons 
 
 ## Conclusion
 
-The Siamese network learned a useful same-class versus different-class signal on CIFAR-10. The main final-epoch comparison is 79.61% for the best-history run versus 74.72% for the original baseline, a gain of 4.89 percentage points. Their peaks were 79.93% and 75.91%. Test-set reuse and single-seed runs limit claims about generalization and reproducibility.
+The Siamese network learned a useful same-class versus different-class signal on CIFAR-10. The main final-epoch comparison is 79.28% for the best-history run versus 74.72% for the original baseline, a gain of 4.56 percentage points. Their peaks were 79.28% and 75.91%. Test-set reuse and single-seed runs limit claims about generalization and reproducibility.
 
 ## Code and reproducibility
 

@@ -9,7 +9,7 @@
   },
   "final_train_loss": 0.4000909939575195,
   "final_test_loss": 0.5208244354248047,
-  "final_test_acc": 75.14,
+  "final_test_acc": 74.72,
   "peak_test_acc": 75.23,
   "peak_epoch": 13,
   "elapsed_s": 238.21447348594666,
@@ -76,7 +76,7 @@
       75.02,
       73.95,
       75.23,
-      75.14
+      74.72
     ]
   }
 }

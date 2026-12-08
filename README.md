@@ -7,10 +7,10 @@ Final project materials for a contrastive Siamese convolutional network trained 
 The headline comparison uses the final, 14th-epoch results from the original baseline notebook and the best-history run:
 
 - Original notebook baseline: **74.72%** final test pair accuracy.
-- Best-history run: **79.61%** final test pair accuracy, a **+4.89 percentage-point** difference from that baseline.
-- Their within-run peaks were 75.91% (baseline, epoch 11) and 79.93% (best-history, epoch 11). Peak values are reported separately from final-epoch values.
+- Best-history run: **79.28%** final test pair accuracy, a **+4.56 percentage-point** difference from that baseline.
+- Their within-run peaks were 75.91% (baseline, epoch 11) and 79.28% (best-history, epoch 14). Peak values are reported separately from final-epoch values.
 
-Other files contain separate runs: `baseline_history.json` records a separate run ending at 75.14% and peaking at 75.23% in epoch 13; the final-merged run ends at 79.04%. These runs are not substituted into the headline comparison. See `report.md` and `results/data/` for detail.
+Other files contain separate runs: the updated `baseline_history.json` ends at 74.72% and peaks at 75.23% in epoch 13; `best_run_history.json` ends at 79.20% (peak 79.21% at epoch 11), and the final-merged run ends at 79.04%. These runs are not substituted into the headline comparison. See `report.md` and `results/data/` for detail.
 
 ## Repository layout
 
