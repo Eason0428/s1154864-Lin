@@ -36,7 +36,7 @@ All listed comparisons use the supplied experiment results and run histories. Ex
 
 ### Training progression
 
-The baseline reached a peak of 75.23% test pair accuracy at epoch 13, while its final accuracy was 75.14%. The best-history run reached 79.93% at epoch 11 and ended at 79.61%. In a separate run, final-merged history reached 79.04% at epoch 14. Training losses decreased in all displayed runs; test loss and accuracy fluctuated, so the minimum training loss does not imply the best test epoch.
+The baseline reached a peak of 75.23% test pair accuracy at epoch 13, while its final accuracy was 74.72%. The best-history run reached 79.93% at epoch 11 and ended at 79.61%. In a separate run, final-merged history reached 79.04% at epoch 14. Training losses decreased in all displayed runs; test loss and accuracy fluctuated, so the minimum training loss does not imply the best test epoch.
 
 ![Baseline training curves](results/figures/baseline_training_curve.png)
 
