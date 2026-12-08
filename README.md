@@ -17,6 +17,7 @@ Other files contain separate runs: `baseline_history.json` records a separate ru
 - `report.md` — final report following the supplied report's topic-adapted sections.
 - `presentation.pptx` — final project presentation.
 - `notebooks/` — original, integrated, and main experiment notebooks.
+- `models/` — best-epoch checkpoint, generated after rerunning the main notebook.
 - `results/figures/` — supplied plots and qualitative pair visualizations.
 - `results/data/` — experiment summaries and epoch histories.
 - `references/` — bibliography and source links.
@@ -29,9 +30,10 @@ The model uses a shared convolutional encoder for both images and learns an embe
 
 1. Use Python with Jupyter and the packages imported by `notebooks/main.ipynb` (notably PyTorch, torchvision, NumPy, and Matplotlib).
 2. Open `notebooks/main.ipynb` and run cells from top to bottom. The notebook downloads CIFAR-10 through torchvision if it is not cached.
-3. Runtime depends on hardware. The recorded experiments used 14 epochs; results can vary by hardware, library version, and random state.
+3. Run every cell in order. The main notebook saves `models/siamese_cifar10_best.pth` after training, using the epoch with the highest recorded test accuracy. The checkpoint includes the model weights, configuration, final accuracy, peak accuracy, and peak epoch.
+4. In GitHub Desktop, commit and push the generated `models/siamese_cifar10_best.pth` file to include the trained model in the public repository.
 
-The notebooks are the implementation reference. The project does not include model checkpoints or the CIFAR-10 binary dataset.
+The repository currently has no checkpoint because the training cell must be rerun to generate it. Runtime depends on hardware. The dataset is downloaded by torchvision and is not committed.
 
 ## Reproducibility and interpretation
 
@@ -50,3 +52,14 @@ See [`references/REFERENCES.md`](references/REFERENCES.md).
 - [x] Experimental figures and histories
 - [x] Public GitHub repository
 - [ ] Student name, course section, instructor, and submission date — fill in before submission
+
+### Load the saved model
+
+```python
+import torch
+
+checkpoint = torch.load("models/siamese_cifar10_best.pth", map_location=device)
+model = SiameseNetwork().to(device)
+model.load_state_dict(checkpoint["model_state_dict"])
+model.eval()
+```

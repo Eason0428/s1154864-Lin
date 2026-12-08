@@ -81,7 +81,7 @@ The Siamese network learned a useful same-class versus different-class signal on
 
 ## Code and reproducibility
 
-Run `notebooks/main.ipynb` from top to bottom in Jupyter with PyTorch, torchvision, NumPy, and Matplotlib installed. CIFAR-10 is loaded through torchvision. The JSON files preserve configurations and epoch metrics; supplied plots are stored under `results/figures/`. Dataset files and trained checkpoints are not bundled.
+Run `notebooks/main.ipynb` from top to bottom in Jupyter with PyTorch, torchvision, NumPy, and Matplotlib installed. CIFAR-10 is loaded through torchvision. The JSON files preserve configurations and epoch metrics; supplied plots are stored under `results/figures/`. The main notebook now saves the best-epoch checkpoint to `models/siamese_cifar10_best.pth` when rerun. That checkpoint is not included until training is run and the generated file is committed.
 
 ## References and individual contribution
 
