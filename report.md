@@ -1,11 +1,11 @@
 # Final Project Report
 
-## Siamese Networks for CIFAR-10 Pair Verification
+# Siamese Networks for CIFAR-10 Pair Verification
 
-**Course:** Pattern Recognition (EEB532 template adapted)  
-**Student:**林奕辰  
-**Instructor / section:** [Add details]  
-**Date:** [Add submission date]
+Course:Pattern Recognition  
+StudentName:林奕辰  
+StudentId:1154864
+
 
 ## Abstract
 
