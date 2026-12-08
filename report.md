@@ -2,10 +2,8 @@
 
 ## Siamese Networks for CIFAR-10 Pair Verification
 
-**Course:** Pattern Recognition (EEB532 template adapted)  
-**Student:** [Add your name]  
-**Instructor / section:** [Add details]  
-**Date:** [Add submission date]
+**StudentNAME:** 林奕辰  
+**StudentID:** 1154864  
 
 ## Abstract
 
@@ -13,7 +11,12 @@ This project studies whether a Siamese convolutional network can verify if two s
 
 ## Overview and research questions
 
-Image classification assigns one label to an image. Pair verification predicts whether two images share a class, which is useful when category comparisons are needed. This project asks: (1) How do training progress and pair predictions evolve across epochs? (2) Which tested training settings improve pair accuracy? (3) What kinds of pairs remain difficult?
+Image classification assigns one label to an image.  
+Pair verification predicts whether two images share a class, which is useful when category comparisons are needed.  
+**This project asks:**  
+(1) How do training progress and pair predictions evolve across epochs?  
+(2) Which tested training settings improve pair accuracy?  
+(3) What kinds of pairs remain difficult?
 
 ## Data and method
 
