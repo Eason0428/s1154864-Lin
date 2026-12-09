@@ -6,6 +6,6 @@
 4. Krizhevsky, A. (2009). “Learning Multiple Layers of Features from Tiny Images.” University of Toronto technical report. https://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf. (CIFAR-10 dataset.)
 5. PyTorch documentation. “torchvision.datasets.CIFAR10.” https://pytorch.org/vision/stable/generated/torchvision.datasets.CIFAR10.html. (Dataset loading reference.)
 
-## Contribution statement (complete before submission)
+## Contribution statement  
 
-[Describe which code was reused, what you implemented or changed, which experiments you personally ran, and where those changes appear in the repository.]
+While keeping the dual-branch weight-sharing Siamese similarity architecture intact, this project establishes a comparable baseline through reproduction and expands the task from simpler datasets to higher-difficulty image-pairing scenarios. Through controlled single-variable experiments, it systematically evaluates how preprocessing normalization, optimizer and learning rate settings, batch size, and learning rate decay (gamma) affect convergence stability, pairing accuracy, and overall training runtime, clarifying the trade-offs and limitations between performance and efficiency across each factor.
