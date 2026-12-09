@@ -11,7 +11,7 @@ This project studies whether a Siamese convolutional network can verify if two s
 
 Image classification assigns one label to an image.  
 Pair verification predicts whether two images share a class, which is useful when category comparisons are needed.  
-**This project asks:**  
+**Question**  
 (1) How do training progress and pair predictions evolve across epochs?  
 (2) Which tested training settings improve pair accuracy?  
 (3) What kinds of pairs remain difficult?
