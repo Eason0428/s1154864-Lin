@@ -1,6 +1,4 @@
-# Final Project Report
-
-## Siamese Networks for CIFAR-10 Pair Verification
+# Siamese Networks for CIFAR-10 Pair Verification
 
 **StudentNAME:** 林奕辰  
 **StudentID:** 1154864  
