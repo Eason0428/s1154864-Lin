@@ -1,6 +1,7 @@
 # Siamese Network for CIFAR-10 Pair Verification
+## View the Project
+[Open the project website](https://eason0428.github.io/s1154864-Lin/)
 
-This project trains a Siamese neural network to decide whether two CIFAR-10 images belong to the same class.
 ## Project summary
 
 - **Dataset:** CIFAR-10 (32 × 32 RGB images, 10 classes)
