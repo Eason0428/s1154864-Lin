@@ -2,7 +2,6 @@
 
 **Student:** 林奕辰  
 **Student ID:** 1154864  
-**Course:** Pattern Recognition — Final Project
 
 ## Abstract
 
