@@ -13,33 +13,6 @@
 
 The baseline reached a peak of 75.91% at epoch 11. This peak is different from its final-epoch result of 74.72%.
 
-## Repository contents
-
-```text
-.
-├── .gitignore
-├── Final Project.pptx
-├── Final Project_report.html
-├── README.md
-├── report.md
-├── notebooks/
-│   ├── CIFAR-10-original.ipynb
-│   ├── CIFAR-10-integrated.ipynb
-│   └── main.ipynb
-├── references/
-│   ├── README.md
-│   └── four cited paper PDFs
-└── results/
-    └── figures/
-        ├── ablation_groups_comparison.png
-        ├── baseline_prediction_pairs.png
-        ├── best_prediction_pairs.png
-        ├── best_training_curve.png
-        ├── prediction_pairs_visualization.png
-        └── training_curves.png
-```
-
-
 ## Experiments
 
 Four one-factor comparisons examined input normalization, optimizer and learning rate, batch size, and StepLR gamma. In the recorded comparisons, CIFAR-10 standardization scored 78.33%; AdamW (`lr = 10⁻³`, weight decay `10⁻⁴`) scored 76.10%; batch size 128 scored 75.02%; and gamma 1.0 scored 79.44% within its comparison group. The selected main run used the configuration listed above and reached 79.28% at epoch 14.
